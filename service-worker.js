@@ -1,4 +1,4 @@
-const CACHE='elevore360d-local-deals-customer-v2-6';
+const CACHE='elevore360d-local-deals-customer-v2-7-facebook';
 const CORE=['./','index.html','style.css','app.js','manifest.json','elevore360d-logo.jpg','icon-192.png','icon-512.png','share-qr.png','install.js'];
 
 self.addEventListener('install', event => {
