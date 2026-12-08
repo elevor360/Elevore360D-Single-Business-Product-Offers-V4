@@ -1,5 +1,5 @@
-const CACHE='elevore360d-local-deals-customer-v2-7-facebook';
-const CORE=['./','index.html','style.css','app.js','manifest.json','elevore360d-logo.jpg','icon-192.png','icon-512.png','share-qr.png','install.js'];
+const CACHE='elevore360d-single-business-products-v4-3-finder';
+const CORE=['./','index.html','fleetwood.html','style.css','app.js','manifest.json','elevore360d-logo.jpg','icon-192.png','icon-512.png','install.js','share-qr.png'];
 
 self.addEventListener('install', event => {
   self.skipWaiting();
@@ -9,19 +9,22 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key))))
+      .then(keys => Promise.all(keys.filter(key => key !== CACHE && key.startsWith('elevore360d-single-business-products-')).map(key => caches.delete(key))))
       .then(() => self.clients.claim())
   );
 });
 
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
+  if (event.request.mode === 'navigate') { event.respondWith(fetch(event.request).catch(() => caches.match(event.request,{ignoreSearch:true}))); return; }
+  if (new URL(event.request.url).origin !== self.location.origin) return;
   const url = new URL(event.request.url);
-  const isBusinessData = /\/(businesses|business-settings|advert-settings)\.json$/i.test(url.pathname);
-  const isBusinessImage = /\/(business\d{3}|advert[-_a-z0-9]*|ad[-_a-z0-9]*)\.(jpg|jpeg|png|webp|mp4|webm)$/i.test(url.pathname);
+  const isSettingsData = url.pathname.endsWith('/business-settings.json');
+  const isBusinessData = url.pathname.endsWith('/businesses.json') || url.pathname.endsWith('businesses.json');
+  const isBusinessImage = /business\d{3}\.(jpg|jpeg|png|webp)$/i.test(url.pathname);
 
   // Business data and advertising pictures: always try the live GitHub Pages copy first.
-  if (isBusinessData || isBusinessImage) {
+  if (isSettingsData || isBusinessData || isBusinessImage) {
     event.respondWith(
       fetch(event.request, {cache:'no-store'})
         .then(response => {

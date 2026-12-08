@@ -1,9 +1,9 @@
 {
-  "name": "Elevore360D Local Deals",
-  "short_name": "Local Deals",
+  "name": "Local Deals Fleetwood",
+  "short_name": "Fleetwood Deals",
   "description": "Local business discounts and offers.",
-  "id": "./",
-  "start_url": "./",
+  "id": "./single-business-products-v1",
+  "start_url": "./fleetwood.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#111111",
