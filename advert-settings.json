@@ -1,4 +1,157 @@
 {
   "version": 2,
-  "adverts": []
+  "adverts": [
+    {
+      "position": 1,
+      "enabled": true,
+      "title": "Belle Lingerie – Designer Lingerie, Bras, Swimwear & Nightwear",
+      "filename": "belle.png",
+      "description": "Discover a world of style and comfort with Belle Lingerie. From everyday essentials to elegant designer lingerie, explore a wide selection of flattering bras, underwear, swimwear and nightwear to suit different shapes, sizes and occasions.",
+      "link": "https://bellelingerie.link/xxyUx"
+    },
+    {
+      "position": 2,
+      "enabled": true,
+      "title": "Beds Online Store – Luxury Beds, Mattresses & Affordable Bedroom Furniture",
+      "filename": "beds.png",
+      "description": "Sleep Better, Live Better – Luxury Comfort at Affordable Prices,\nTransform your bedroom into a relaxing retreat with Beds Online Store. Discover stylish British-made beds, premium mattresses and bedroom furniture designed to combine comfort, quality and value.",
+      "link": "https://www.paidonresults.net/c/63151/1/2639/0"
+    },
+    {
+      "position": 3,
+      "enabled": true,
+      "title": "Skiworld – Ski Holidays, Luxury Chalets & Snowboarding Adventures",
+      "filename": "ski.png",
+      "description": "Escape to the Mountains – Your Next Winter Adventure Starts Here,\nSwap everyday life for breathtaking mountain scenery and unforgettable adventures with Skiworld. Whether you're planning your first skiing holiday, a family winter escape or a snowboarding trip with friends, discover accommodation and holiday options to suit your travel style and budget.",
+      "link": "https://skiworld.link/9ZEkQ"
+    },
+    {
+      "position": 4,
+      "enabled": true,
+      "title": "World of Wallpaper – Stylish Wallpaper & Home Decorating Essentials",
+      "filename": "wow.png",
+      "description": "Transform Your Walls. Refresh Your Home. Discover Your Style,\nGive your home a fresh new look with World of Wallpaper. Whether you're creating a statement feature wall, refreshing your living room or decorating a child's bedroom, discover inspiring wallpaper designs to suit your personal style and budget.",
+      "link": "https://www.paidonresults.net/c/63151/1/1939/0"
+    },
+    {
+      "position": 5,
+      "enabled": true,
+      "title": "Winning Moves – Family Board Games, Card Games & Gifts",
+      "filename": "winning.png",
+      "description": "Bring Everyone Together – Let the Games Begin!\nTurn family nights, holidays and get-togethers into memorable adventures with Winning Moves. Discover a collection of board games, card games and quizzes inspired by favourite characters, films, sports and destinations.",
+      "link": "https://www.paidonresults.net/c/63151/1/1955/0"
+    },
+    {
+      "position": 6,
+      "enabled": true,
+      "title": "Elegant Showers – Stylish Bathrooms, Shower Enclosures & Home Furniture",
+      "filename": "showers.png",
+      "description": "Transform Your Bathroom. Discover Everyday Luxury.\nGive your home a fresh new look with Elegant Showers, a UK online bathroom retailer offering stylish solutions for modern and traditional interiors. Whether you're planning a complete bathroom renovation or simply refreshing your shower area, discover practical designs to suit your space and budget.",
+      "link": "https://elegantshowers.uk/bPxmO"
+    },
+    {
+      "position": 7,
+      "enabled": true,
+      "title": "EnVie Lingerie – Discover Beautiful Bras, Swimwear & Everyday Comfort",
+      "filename": "envie.png",
+      "description": "Feel comfortable, supported and confident with EnVie Lingerie. Discover a carefully selected collection of women's lingerie, stylish swimwear and specialist underwear for every stage of life.",
+      "link": "https://www.paidonresults.net/c/63151/1/361/0"
+    },
+    {
+      "position": 8,
+      "enabled": true,
+      "title": "Tiger Tags – Personalised Name Labels & School Name Stickers",
+      "filename": "tiger.png",
+      "description": "Label It. Love It. Keep School Belongings Organised!\nMake busy school mornings a little easier with Tiger Tags. Discover colourful personalised name labels that help children recognise their belongings and help parents reduce lost property.",
+      "link": "https://tigertags.link/snPYi"
+    },
+    {
+      "position": 9,
+      "enabled": true,
+      "title": "Urban Bar – Luxury Glassware, Cocktail Accessories & Professional Barware",
+      "filename": "urban.png",
+      "description": "Serve in Style. Entertain with Elegance.\nBring a touch of sophistication to your home with Urban Bar. Explore distinctive glassware and professional bar accessories that combine stylish design with everyday practicality. Whether you are creating a home bar, entertaining guests or searching for a thoughtful gift, discover inspiration for every occasion.",
+      "link": "https://www.paidonresults.net/c/63151/1/2620/0"
+    },
+    {
+      "position": 10,
+      "enabled": true,
+      "title": "The Big Little Duvet Company – Extra Large Single Duvets & Luxury Bedding",
+      "filename": "duvet.png",
+      "description": "More Room to Snuggle. More Comfort Every Night.\nSay goodbye to uncovered toes and nightly battles over the duvet. Discover The Big Little Duvet Company, a UK bedding specialist offering generously sized single duvets measuring 165 × 220 cm, manufactured in Britain.",
+      "link": "https://thebiglittleduvetcompany.com/rVScA"
+    },
+    {
+      "position": 11,
+      "enabled": true,
+      "title": "Cocktail Crates – Cocktail Gift Sets, Mocktail Boxes & Home Mixology",
+      "filename": "crates.png",
+      "description": "Shake Up Your Gift Ideas with Cocktail Crates.\nDiscover a creative collection of cocktail-making kits and mocktail gift boxes from Cocktail Crates. From birthday presents and anniversary gifts to thoughtful surprises for adult friends and family, explore gift ideas inspired by classic and contemporary mixology.",
+      "link": "https://cocktailcrates.link/KO8AF"
+    },
+    {
+      "position": 12,
+      "enabled": true,
+      "title": "Cartridgex – Affordable Printer Ink, Toner & Office Supplies",
+      "filename": "cartridges.png",
+      "description": "Print More. Spend Less. Shop Smarter.\nKeep your printer ready for everyday tasks with Cartridgex. Whether you're printing family photographs, school projects, business invoices or important documents, discover affordable printing supplies for your home or office.",
+      "link": "https://cartridgex.link/DtEnC"
+    },
+    {
+      "position": 13,
+      "enabled": true,
+      "title": "Dead Good Undies – Men's Designer Underwear, Swimwear & Clothing",
+      "filename": "deadgood.png",
+      "description": "Upgrade Your Everyday Comfort. Discover Your Style.\nRefresh your wardrobe with Dead Good Undies, a UK-based specialist in men's designer underwear, swimwear and casual tops. From comfortable everyday essentials to bold colours and contemporary designs, discover styles to suit your personality and lifestyle.",
+      "link": "https://deadgoodundies.net/ZHJbS"
+    },
+    {
+      "position": 14,
+      "enabled": true,
+      "title": "",
+      "filename": "",
+      "description": "",
+      "link": ""
+    },
+    {
+      "position": 15,
+      "enabled": true,
+      "title": "The British Belt Company – Handmade Leather Belts & Timeless Accessories",
+      "filename": "belts.png",
+      "description": "British Craftsmanship. Timeless Style. Exceptional Leather Accessories.\nComplete your look with The British Belt Company, where traditional craftsmanship meets contemporary British style. With a family-run factory in Rutland established in 1946, the company brings generations of leatherworking experience to its collection.",
+      "link": "https://www.paidonresults.net/c/63151/1/1653/0"
+    },
+    {
+      "position": 16,
+      "enabled": true,
+      "title": "Charles Bentley – Stylish Home & Garden Furniture, BBQs and Outdoor Living",
+      "filename": "charles.png",
+      "description": "Transform Your Home. Make More of Your Garden.\nCreate a welcoming home and an outdoor space you'll love with Charles Bentley. A family-run business dating back to 1860, Charles Bentley offers a wide selection of home furnishings, garden furniture and practical everyday essentials.",
+      "link": "https://charlesbentley.shop/cKnxW"
+    },
+    {
+      "position": 17,
+      "enabled": true,
+      "title": "BTR Sports – Reflective Cycling Clothing, Running Gear & Bike Accessories",
+      "filename": "BTR.png",
+      "description": "Be Seen. Keep Moving. Enjoy Every Adventure.\nGet ready for your next outdoor adventure with BTR Sports. Discover practical cycling and running equipment designed for active lifestyles and changeable British weather.",
+      "link": "https://www.paidonresults.net/c/63151/1/2121/0"
+    },
+    {
+      "position": 18,
+      "enabled": true,
+      "title": "Dizzy Duck Designs – Decorative Stencils, Wall Stickers & Window Decals",
+      "filename": "dizzy.png",
+      "description": "Transform Your Home. Get Creative. Make It Yours.\nGive your home a fresh new look with Dizzy Duck Designs, a UK family-run\nbusiness creating decorative stencils, wall decals and window\ndecorations. Whether you’re planning a budget-friendly DIY makeover or\nadding a personal touch to your favourite room, discover creative ways\nto refresh your space without a major renovation.",
+      "link": "https://dizzyduckdesigns.net/JqdPk"
+    },
+    {
+      "position": 19,
+      "enabled": true,
+      "title": "Love My Apparel – Women's Fashion, Occasion Dresses & Accessories",
+      "filename": "love.png",
+      "description": "Dress to Impress – Discover Beautiful Fashion for Every Occasion.\nFind your next favourite outfit with Love My Apparel, an independent women's fashion retailer bringing together its own label and established fashion brands. From elegant evening gowns and romantic floral dresses to relaxed everyday outfits, discover styles to suit your plans and personality.",
+      "link": "https://lovemyapparel.uk/y94pt"
+    }
+  ]
 }
